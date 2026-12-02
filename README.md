@@ -46,13 +46,6 @@
 | [**SilentEnglish**](https://github.com/mahn-don/ingrisk) | Side project: a personal English-learning web app (SvelteKit · SQLite) |
 | [**Kmean-DataClustering-BrowserHistory**](https://github.com/mahn-don/Kmean-DataClustering-BrowserHistory) | K-means clustering on browser history data (Python) |
 
-### 📈 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahn-don&show_icons=true&hide_border=true&theme=tokyonight&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahn-don&layout=compact&hide_border=true&theme=tokyonight"/>
-</p>
-
 ### 📫 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manh_Doan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manh-doan-34b72b248/)
